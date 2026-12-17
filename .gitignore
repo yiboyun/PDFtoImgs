@@ -1,0 +1,5 @@
+*.exe
+*.tmp
+tests/*/
+tests/batch.png
+tests/quick.png
